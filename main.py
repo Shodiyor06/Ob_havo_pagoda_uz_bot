@@ -11,73 +11,72 @@ def main():
     dispatcher = updater.dispatcher
     dispatcher.add_handler(CommandHandler('start', handlers.start))
 
-    dispatcher.add_handler(MessageHandler(Filters.text("FARGONA"), handlers.fargona))
+    dispatcher.add_handler(MessageHandler(Filters.text("FERGANA"), handlers.fargona))
     dispatcher.add_handler(MessageHandler(Filters.text("NAMANGAN"), handlers.namangan))
-    dispatcher.add_handler(MessageHandler(Filters.text("SAMARQAND"), handlers.samarqand))
-    dispatcher.add_handler(MessageHandler(Filters.text("BUXORO"), handlers.buxoro))
-    dispatcher.add_handler(MessageHandler(Filters.text("ANDIJON"), handlers.andijon))
-    dispatcher.add_handler(MessageHandler(Filters.text("NAVOIY"), handlers.navoiy))
-    dispatcher.add_handler(MessageHandler(Filters.text("QASHQADARYO"), handlers.qashqadaryo))
-    dispatcher.add_handler(MessageHandler(Filters.text("SURXONDARYO"), handlers.surxondaryo))
-    dispatcher.add_handler(MessageHandler(Filters.text("JIZZAX"), handlers.jizzax))
-    dispatcher.add_handler(MessageHandler(Filters.text("SIRDARYO"), handlers.sirdaryo))
-    dispatcher.add_handler(MessageHandler(Filters.text("XORAZM"), handlers.xorazm))
-    dispatcher.add_handler(MessageHandler(Filters.text("TOSHKENT VILOYATI"), handlers.toshkent))
-    dispatcher.add_handler(MessageHandler(Filters.text("TOSHKENT SHAHRI"), handlers.toshkent_shahri))
-    dispatcher.add_handler(MessageHandler(Filters.text("QORAQALPOGISTON"), handlers.qoraqalpogiston))
+    dispatcher.add_handler(MessageHandler(Filters.text("SAMARKAND"), handlers.samarqand))
+    dispatcher.add_handler(MessageHandler(Filters.text("BUKHARO"), handlers.buxoro))
+    dispatcher.add_handler(MessageHandler(Filters.text("ANDIJAN"), handlers.andijon))
+    dispatcher.add_handler(MessageHandler(Filters.text("NAVOI"), handlers.navoiy))
+    dispatcher.add_handler(MessageHandler(Filters.text("QASHQADARYA"), handlers.qashqadaryo))
+    dispatcher.add_handler(MessageHandler(Filters.text("SURKHANDARYA"), handlers.surxondaryo))
+    dispatcher.add_handler(MessageHandler(Filters.text("JIZZAKH"), handlers.jizzax))
+    dispatcher.add_handler(MessageHandler(Filters.text("SYRDARYA"), handlers.sirdaryo))
+    dispatcher.add_handler(MessageHandler(Filters.text("KHOREZM"), handlers.xorazm))
+    dispatcher.add_handler(MessageHandler(Filters.text("TASHKENT"), handlers.toshkent_viloyat))
+    dispatcher.add_handler(MessageHandler(Filters.text("TASHKENT CITY"), handlers.toshkent_shahar))
+    dispatcher.add_handler(MessageHandler(Filters.text("QORAQALPOGISTON"), handlers.qoraqalpoq))
     dispatcher.add_handler(MessageHandler(
     Filters.text([
-        "Andijon shahri","Asaka","Baliqchi","Bo'ston","Buloqboshi","Izboskan",
-        "Jalaquduq","Qo'rg'ontepa","Marhamat","Oltinko'l","Paxtaobod","Shahrixon",
-        "Ulug'nor","Xo'jaobod",
+        "Andijan", "Asaka", "Balikchi", "Buston", "Buloqboshi", "Izboskan",
+"Jalakuduk", "Kurgontepa", "Marhamat", "Oltinkul", "Pakhtaabad", "Shahrikhan",
+"Ulugnor", "Khojaabad",
 
-        "Farg'ona shahri","Oltiariq","Bag'dod","Beshariq","Buvayda","Dang'ara",
-        "Furqat","Qo'shtepa","Quva","Rishton","So'x","Toshloq","Uchko'prik",
-        "O'zbekiston","Yozyovon","Quvasoy","Marg'ilon","Kokon",
+"Fergana", "Oltiariq", "Bagdad", "Beshariq", "Buvayda", "Dangara",
+"Furqat", "Kustepa", "Kuva", "Rishton", "Sokh", "Tashlak", "Uchkurgan",
+"Uzbekistan", "Yazyavan", "Kuvasay", "Margilan", "Kokand",
 
-        "Namangan shahri","Chortoq","Chust","Kosonsoy","Mingbuloq","Norin",
-        "Pop","To'raqo'rg'on","Uchqo'rg'on","Uychi","Yangiqo'rg'on",
+"Namangan", "Chartak", "Chust", "Kosonsoy", "Mingbulak", "Naryn",
+"Pap", "Turakurgan", "Uchkurgan", "Uychi", "Yangiqurgan",
 
-        "Samarqand shahri","Bulung'ur","Ishtixon","Jomboy","Kattaqo'rg'on",
-        "Qo'shrabot","Narpay","Nurobod","Oqdaryo","Payariq","Pastdarg'om",
-        "Paxtachi","Tayloq","Urgut",
+"Samarkand", "Bulungur", "Ishtikhon", "Jomboy", "Kattakurgan",
+"Kushrabat", "Narpay", "Nurobod", "Akdarya", "Payariq", "Pastdargom",
+"Pakhtachi", "Taylak", "Urgut",
 
-        "Buxoro shahri","Buxoro","G'ijduvon","Jondor","Kogon","Olot",
-        "Peshku","Qorako'l","Qorovulbozor","Romitan","Shofirkon","Vobkent",
+"Bukhara", "Bukhara District", "Gijduvan", "Jondor", "Kogon", "Alat",
+"Peshku", "Karakul", "Korovulbozor", "Romitan", "Shofirkon", "Vobkent",
 
-        "Navoiy shahri","Karmana","Konimex","Qiziltepa","Navbahor",
-        "Nurota","Xatirchi","Zarafshon","Uchquduq",
+"Navoi", "Karmana", "Konimex", "Kiziltepa", "Navbahor",
+"Nurota", "Khatirchi", "Zarafshan", "Uchkuduk",
 
-        "Qarshi shahri","Chiroqchi","Dehqonobod","G'uzor","Kasbi",
-        "Kitob","Koson","Mirishkor","Muborak","Nishon",
-        "Shahrisabz","Yakkabog'",
+"Karshi", "Chiroqchi", "Dehkanabad", "Guzar", "Kasbi",
+"Kitob", "Koson", "Mirishkor", "Muborak", "Nishon",
+"Shakhrisabz", "Yakkabog",
 
-        "Termiz shahri","Angor","Bandixon","Boysun","Denov","Jarqo'rg'on",
-        "Muzrabot","Oltinsoy","Qiziriq","Qumqo'rg'on","Sherobod",
-        "Sho'rchi","Sariosiyo",
+"Termez", "Angor", "Bandikhon", "Baysun", "Denov", "Jarkurgan",
+"Muzrabot", "Altinsay", "Qiziriq", "Kumkurgan", "Sherobod",
+"Shurchi", "Sariosiyo",
 
-        "Jizzax shahri","Arnasoy","Baxmal","Do'stlik","Forish","G'allaorol",
-        "Mirzacho'l","Paxtakor","Yangiobod","Zafarobod","Zarbdor",
+"Jizzakh", "Arnasay", "Bakhmal", "Dustlik", "Forish", "Gallaaral",
+"Mirzachul", "Pakhtakor", "Yangiabad", "Zafarobod", "Zarbdor",
 
-        "Guliston shahri","Boyovut","Hovos","Mirzaobod","Oqoltin",
-        "Sayxunobod","Sardoba","Sirdaryo","Xovos",
+"Gulistan", "Bayaut", "Hovos", "Mirzaabad", "Akaltin",
+"Saykhunabad", "Sardoba", "Syrdarya", "Khovos",
 
-        "Urganch shahri","Bog'ot","Gurlan","Xiva","Xonqa","Qo'shko'pir",
-        "Shovot","Urganch","Yangiariq","Yangibozor","Hazorasp",
+"Urgench", "Bogot", "Gurlan", "Khiva", "Khonka", "Kushkupir",
+"Shovot", "Urgench District", "Yangiarik", "Yangibazar", "Hazorasp",
 
-        "Bekobod","Boka","Bo'stonliq","Chinoz","Qibray","Ohangaron",
-        "Oqqo'rg'on","Parkent","Piskent","Quyi Chirchiq","Yuqori Chirchiq",
-        "Yangiyo'l","Zangiota","O'rta Chirchiq",
+"Bekabad", "Buka", "Bustonlik", "Chinoz", "Qibray", "Ohangaron",
+"Oqqurgon", "Parkent", "Piskent", "Quyi Chirchiq", "Yukori Chirchiq",
+"Yangiyul", "Zangiata", "Urta Chirchiq",
 
-        "Bektemir","Chilonzor","Mirzo Ulug'bek","Mirobod","Olmazor",
-        "Sergeli","Shayxontohur","Uchtepa","Yakkasaroy","Yunusobod","Yashnobod",
+"Bektemir", "Chilanzar", "Mirzo Ulugbek", "Mirobod", "Olmazar",
+"Sergeli", "Shaykhontohur", "Uchtepa", "Yakkasaray", "Yunusobod", "Yashnobod",
 
-        "Nukus shahri","Amudaryo","Beruniy","Chimboy","Qanliko'l",
-        "Qorao'zak","Kegeyli","Mo'ynoq","Shumanay","Taxtako'pir",
-        "To'rtko'l","Xo'jayli","Ellikqal'a"
+"Nukus", "Amudarya", "Beruni", "Chimbay", "Kanlykul",
+"Karakalpakstan Qoraozak", "Kegeyli", "Muynak", "Shumanay", "Takhtakupir",
+"Turtkul", "Khojayli", "Ellikkala"
+
     ]
-        
-    
     ),
     handlers.start_end
 ))
@@ -85,6 +84,13 @@ def main():
     dispatcher.add_handler(MessageHandler(Filters.text("hududni o'zgartirish"), handlers.start))
     dispatcher.add_handler(MessageHandler(Filters.text('aloqa'), handlers.start_end))
     
+
+   
+    dispatcher.add_handler(MessageHandler(Filters.text("hozirgi ob-havo"), handlers.hozirgi_obhavo))
+    dispatcher.add_handler(MessageHandler(Filters.text("haftalik ob-havo"), handlers.haftalik_obhavo))
+    dispatcher.add_handler(MessageHandler(Filters.text("soatlik ob-havo"), handlers.soatlik_obhavo))
+
+
     updater.start_polling()
     updater.idle()
    
